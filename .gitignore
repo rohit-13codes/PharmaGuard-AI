@@ -1,0 +1,46 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.pytest_tmp/
+*.db
+*.sqlite3
+backups/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+coverage/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Data, Models & Local Uploads (never commit raw archives, weights, or private docs)
+datasets/raw/
+datasets/processed/
+datasets/uploads/
+*.parquet
+*.zip
+*.tar.gz
+*.onnx
+*.safetensors
+*.pt
+*.bin
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

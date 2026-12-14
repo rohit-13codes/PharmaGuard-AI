@@ -1,0 +1,78 @@
+{
+  "dataset_name": "pharmaguard_biomedical_nlp_heldout_v1",
+  "license": "Internal synthetic research evaluation examples (PG-DOC-07)",
+  "examples": [
+    {
+      "id": "ex-01",
+      "text": "Ibuprofen was associated with gastric ulcer in patients treated for osteoarthritis.",
+      "entities": [
+        {"entity_type": "MEDICINE", "text_span": "Ibuprofen", "negated": false},
+        {"entity_type": "ADVERSE_EVENT", "text_span": "gastric ulcer", "negated": false},
+        {"entity_type": "CONDITION", "text_span": "osteoarthritis", "negated": false}
+      ],
+      "relations": [
+        {"relation_type": "ASSOCIATED_WITH_EVENT", "subject_span": "Ibuprofen", "object_span": "gastric ulcer"},
+        {"relation_type": "STUDIED_FOR_CONDITION", "subject_span": "Ibuprofen", "object_span": "osteoarthritis"}
+      ]
+    },
+    {
+      "id": "ex-02",
+      "text": "In type 2 diabetes, metformin showed no hepatotoxicity and mild nausea.",
+      "entities": [
+        {"entity_type": "CONDITION", "text_span": "type 2 diabetes", "negated": false},
+        {"entity_type": "MEDICINE", "text_span": "metformin", "negated": false},
+        {"entity_type": "ADVERSE_EVENT", "text_span": "hepatotoxicity", "negated": true},
+        {"entity_type": "ADVERSE_EVENT", "text_span": "nausea", "negated": false}
+      ],
+      "relations": [
+        {"relation_type": "STUDIED_FOR_CONDITION", "subject_span": "metformin", "object_span": "type 2 diabetes"},
+        {"relation_type": "ASSOCIATED_WITH_EVENT", "subject_span": "metformin", "object_span": "hepatotoxicity"},
+        {"relation_type": "ASSOCIATED_WITH_EVENT", "subject_span": "metformin", "object_span": "nausea"}
+      ]
+    },
+    {
+      "id": "ex-03",
+      "text": "Concomitant warfarin with ibuprofen increased gastrointestinal bleeding risk.",
+      "entities": [
+        {"entity_type": "MEDICINE", "text_span": "warfarin", "negated": false},
+        {"entity_type": "MEDICINE", "text_span": "ibuprofen", "negated": false},
+        {"entity_type": "ADVERSE_EVENT", "text_span": "gastrointestinal bleeding", "negated": false}
+      ],
+      "relations": [
+        {"relation_type": "ASSOCIATED_WITH_EVENT", "subject_span": "warfarin", "object_span": "gastrointestinal bleeding"},
+        {"relation_type": "ASSOCIATED_WITH_EVENT", "subject_span": "ibuprofen", "object_span": "gastrointestinal bleeding"},
+        {"relation_type": "CO_MENTIONED_INTERACTION", "subject_span": "warfarin", "object_span": "ibuprofen"}
+      ]
+    },
+    {
+      "id": "ex-04",
+      "text": "Atorvastatin for hyperlipidemia was linked to myopathy, without anaphylaxis.",
+      "entities": [
+        {"entity_type": "MEDICINE", "text_span": "Atorvastatin", "negated": false},
+        {"entity_type": "CONDITION", "text_span": "hyperlipidemia", "negated": false},
+        {"entity_type": "ADVERSE_EVENT", "text_span": "myopathy", "negated": false},
+        {"entity_type": "ADVERSE_EVENT", "text_span": "anaphylaxis", "negated": true}
+      ],
+      "relations": [
+        {"relation_type": "STUDIED_FOR_CONDITION", "subject_span": "Atorvastatin", "object_span": "hyperlipidemia"},
+        {"relation_type": "ASSOCIATED_WITH_EVENT", "subject_span": "Atorvastatin", "object_span": "myopathy"},
+        {"relation_type": "ASSOCIATED_WITH_EVENT", "subject_span": "Atorvastatin", "object_span": "anaphylaxis"}
+      ]
+    },
+    {
+      "id": "ex-05",
+      "text": "Lisinopril in hypertension caused dizziness and headache.",
+      "entities": [
+        {"entity_type": "MEDICINE", "text_span": "Lisinopril", "negated": false},
+        {"entity_type": "CONDITION", "text_span": "hypertension", "negated": false},
+        {"entity_type": "ADVERSE_EVENT", "text_span": "dizziness", "negated": false},
+        {"entity_type": "ADVERSE_EVENT", "text_span": "headache", "negated": false}
+      ],
+      "relations": [
+        {"relation_type": "STUDIED_FOR_CONDITION", "subject_span": "Lisinopril", "object_span": "hypertension"},
+        {"relation_type": "ASSOCIATED_WITH_EVENT", "subject_span": "Lisinopril", "object_span": "dizziness"},
+        {"relation_type": "ASSOCIATED_WITH_EVENT", "subject_span": "Lisinopril", "object_span": "headache"}
+      ]
+    }
+  ]
+}
